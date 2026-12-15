@@ -9,6 +9,8 @@ TOPICS.md 是本仓选题的**唯一真相源**。以下三条每次运行都适
 
 **若 N_pub ≥ N_top（TOPICS 已全部写完）**：本次**不生成任何页面、不修改 TOPICS.md、绝不自己发明新主题**；直接结束（至多发一条『本站已写完 TOPICS 路线图，补充新主题后自动续写』的通知，且仅在你判断这是刚写完的当次时发，不要每次都发）。**这条优先级高于本仓 routine prompt 里任何"超表就自造新主题"的旧措辞。** 新主题只由 BigCat 手动或 deep-research 反哺加进 TOPICS.md；加了之后守卫会自动重开、routine 自然续写。
 
+> **缺号自查提示**：因为外部 `verify-routine-caps` 守卫按最高编号 `max(day)` 比较 `N_pub` 与 `N_top`，**严禁越序跳号发布**（历史上 Day 73 越序发布曾导致 Day 68–72 被守卫误停，后顺延至 Day 74–78 解锁）。常规运行时，选号以 `TOPICS.md` 中**尚未有对应 `*-dayN.html` 文件的最小编号**为准；若发现小于 `N_pub` 的缺号，不要直接跳过，需上报或按规则顺延。
+
 ## 2. 自愈（保持 TOPICS ⊇ 已发布）
 **只在越界时动手**：若本期 Day/编号按 TOPICS 计划写、TOPICS 里本就有这行 → 不动。只有当你发布的编号是 **TOPICS.md 里没有的**（用户手动指定主题、或 deep-research 反哺内容，当时漏记进 TOPICS）时：
 1. 用本期页面标题/副标题，在 TOPICS.md **末尾 append** 一行 `- Day N: <主题> — <要点>`（前缀 Day/Week/Issue/Book/Topic 随本仓约定，先 `grep` 看已有行照抄）。

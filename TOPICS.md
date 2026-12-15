@@ -2,8 +2,7 @@
 
 > **⚠️ routine 须知**：本表即全部计划。只写下面**已列出**的条目；**全部写完就停**——别自己发明新主题、别往本文件加行。写完只发一条 PushNotification 请 BigCat 补充。（新条目由 BigCat / deep-research 反哺加进本表，届时你自然继续写。）
 
-每行 `- [ ]` 是未生成，`- [x]` 是已生成。Routine 每次跑完会把对应行改成 `- [x]`。
-全部 `[x]` 后，routine 生成新人物并 append 到末尾（标 `[x]`），不可重复。
+源是仓库中的文件本身（`ls *-day*.html`）。本文件是主题查找表：N → 人物。**本路线图当前至 Day 78 封顶（Day 68–72 留空，共 73 人），写完即停。**
 多考虑思想者、科学家、艺术家、社会改革者，不要只选 CEO 与创业家。
 
 - Day 1: Charlie Munger — Daily Journal 决策风格, 1973-74 市场崩盘体验, 人生清单与反向思考
@@ -73,9 +72,10 @@
 - Day 65: Martin Luther King Jr. — 蒙哥马利抵制, 我有一个梦, 非暴力抗争, 晚年的激进化
 - Day 66: John Maynard Keynes — 凡尔赛的预言, 《通论》的革命, 布雷顿森林体系, 艺术与投机
 - Day 67: Adam Smith — 《道德情操论》与《国富论》, 看不见的手的误读, 同情与市场, 苏格兰启蒙
-- Day 68: Amartya Sen — 饥荒与自由, 能力进路, 福利经济学, 跨文化的正义观
-- Day 69: Johann Sebastian Bach — 巴洛克的巅峰, 信仰与结构之美, 生前的平凡, 身后的复兴
-- Day 70: William Shakespeare — 身份之谜, 人性的全景, 对语言的创造, 永恒的现代性
-- Day 71: Lev Tolstoy — 《战争与和平》, 贵族的良心危机, 晚年的出走, 非暴力思想之源
-- Day 72: Muhammad Ali — 拳台内外, 拒服兵役, 信仰与抗争, 帕金森的晚年
+<!-- Day 68–72 留空：因 Day 73（Larry Page & Sergey Brin）越序发布导致 max(day)=73 触发自停守卫，原 Day 68–72 五位未写人物顺延至 Day 74–78 -->
 - Day 73: Larry Page & Sergey Brin — 斯坦福相遇与 PageRank, 「不作恶」的兴废, Alphabet 重组与退居幕后, AI 时代的回归
+- Day 74: Amartya Sen — 饥荒与自由, 能力进路, 福利经济学, 跨文化的正义观
+- Day 75: Johann Sebastian Bach — 巴洛克的巅峰, 信仰与结构之美, 生前的平凡, 身后的复兴
+- Day 76: William Shakespeare — 身份之谜, 人性的全景, 对语言的创造, 永恒的现代性
+- Day 77: Lev Tolstoy — 《战争与和平》, 贵族的良心危机, 晚年的出走, 非暴力思想之源
+- Day 78: Muhammad Ali — 拳台内外, 拒服兵役, 信仰与抗争, 帕金森的晚年
