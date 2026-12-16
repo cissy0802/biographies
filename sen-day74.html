@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>人物传记 · Amartya Sen · Day 74</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Noto Serif SC","Songti SC",Georgia,serif;background:#1a1f2e;color:#e8e4d8;line-height:1.85}
+.container{max-width:780px;margin:0 auto;padding:24px 20px 60px}
+header{text-align:center;padding:48px 0 36px;border-bottom:1px solid rgba(212,175,55,0.2)}
+.week-tag{display:inline-block;padding:4px 14px;border:1px solid #d4af37;border-radius:20px;color:#d4af37;font-size:0.78rem;letter-spacing:2px;font-family:Georgia,serif;margin-bottom:18px}
+header h1{font-size:2.2rem;font-weight:800;background:linear-gradient(135deg,#d4af37 0%,#f4e3a1 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:2px;line-height:1.3}
+header .years{margin-top:12px;font-size:0.95rem;color:#a0a4b0;font-family:Georgia,serif;letter-spacing:1px}
+header .role{margin-top:8px;font-size:1rem;color:#f4e3a1;font-style:italic}
+.epigraph{margin:32px auto 0;padding:18px 24px;max-width:600px;border-left:2px solid #d4af37;background:rgba(212,175,55,0.05);font-style:italic;color:#c8c4b8;font-size:0.95rem;text-align:left}
+.card{margin-top:28px;padding:28px 26px;background:rgba(255,255,255,0.04);border:1px solid rgba(212,175,55,0.18);border-radius:10px;border-left:3px solid #d4af37}
+.card h2{font-size:1.1rem;color:#d4af37;margin-bottom:16px;letter-spacing:2px;font-weight:700;padding-bottom:10px;border-bottom:1px dashed rgba(212,175,55,0.25)}
+.card h2 .icon{margin-right:8px}
+.card p{margin-bottom:14px;font-size:1rem;color:#e8e4d8}
+.card p:last-child{margin-bottom:0}
+.card .source{font-size:0.84rem;color:#8a8e98;font-style:italic;margin-top:10px;display:block}
+blockquote{margin:14px 0;padding:12px 18px;border-left:2px solid #d4af37;background:rgba(0,0,0,0.2);font-style:italic;color:#f4e3a1;font-size:0.95rem}
+.quote-list{list-style:none}
+.quote-list li{margin-bottom:18px;padding-left:18px;border-left:2px solid rgba(212,175,55,0.4)}
+.quote-list .en{color:#f4e3a1;font-style:italic;display:block;margin-bottom:4px}
+.quote-list .cn{color:#c8c4b8;font-size:0.92rem;display:block;margin-bottom:4px}
+.quote-list .src{color:#8a8e98;font-size:0.8rem}
+.tl{list-style:none;margin:4px 0 0;padding-left:20px;border-left:2px solid rgba(212,175,55,0.3)}
+.tl li{position:relative;margin-bottom:15px;padding-left:12px}
+.tl li:last-child{margin-bottom:0}
+.tl li::before{content:"";position:absolute;left:-26px;top:9px;width:9px;height:9px;border-radius:50%;background:#d4af37;box-shadow:0 0 0 3px rgba(212,175,55,0.14)}
+.tl li.dim::before{background:#6a6e78;box-shadow:none}
+.tl .yr{display:block;color:#d4af37;font-family:Georgia,serif;font-size:0.85rem;letter-spacing:1px}
+.tl .ev{color:#c8c4b8;font-size:0.94rem}
+.think{background:linear-gradient(135deg,rgba(212,175,55,0.08) 0%,rgba(212,175,55,0.02) 100%);border-left:3px solid #f4e3a1}
+details{margin-bottom:14px;border-bottom:1px dotted rgba(255,255,255,0.12);padding-bottom:10px}
+details summary{cursor:pointer;color:#f4e3a1;font-size:1rem;font-weight:600;padding:6px 0}
+details div{margin-top:10px;color:#c8c4b8;font-size:0.93rem;padding-left:10px}
+nav{margin-top:48px;text-align:center}
+nav a{display:inline-block;padding:12px 28px;border:1px solid #d4af37;border-radius:6px;color:#d4af37;text-decoration:none;font-size:0.9rem;letter-spacing:2px;transition:all 0.2s}
+nav a:hover{background:#d4af37;color:#1a1f2e}
+footer{text-align:center;padding:30px 0 0;font-size:0.8rem;color:#6a6e78}
+@media(max-width:600px){header h1{font-size:1.6rem}.card{padding:22px 18px}.container{padding:18px 14px 40px}}
+.crossx{border-left-color:#8fb3c9;background:rgba(143,179,201,0.05)}
+.crossx h2{color:#a9c6d8;border-bottom-color:rgba(143,179,201,0.3)}
+.crossx ul{list-style:none}
+.crossx li{padding:10px 0;font-size:0.95rem;color:#c8c4b8;border-bottom:1px dashed rgba(143,179,201,0.2)}
+.crossx li:last-child{border-bottom:none;padding-bottom:0}
+.crossx b{color:#a9c6d8}
+.takeaways{counter-reset:tk;list-style:none;margin:0;padding:0}
+.takeaways li{counter-increment:tk;position:relative;padding:10px 0 10px 40px;border-top:1px solid rgba(212,175,55,0.14);font-size:0.95rem;line-height:1.75;color:#e8e4d8}
+.takeaways li:first-child{border-top:none;padding-top:0}
+.takeaways li:last-child{padding-bottom:0}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:0;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:0.78rem;color:#d4af37}
+.takeaways li:first-child::before{top:2px}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="week-tag">DAY 74 · 2026</div>
+<h1>人物传记：阿马蒂亚 · 森<br/>Amartya Sen</h1>
+<div class="years">1933 — · 印度孟加拉</div>
+<div class="role">福利经济学家 · 社会选择理论 · 饥荒与「权利」分析 · 能力进路的提出者 · 1998 年诺贝尔经济学奖</div>
+<div class="epigraph">值得学的是：<strong>他把「有没有粮食」改问成「谁拿得到粮食」，把「GDP 多高」改问成「人能做成什么」——换一个问题，就换了一整门学科的视野。</strong>值得警醒的是：问题问对了，答案的实证与操作层面仍可能很薄，而他常把这部分留给别人。</div>
+</header>
+<section class="card">
+<h2><span class="icon">◆</span>【生平梗概】</h2>
+<p>1933 年 11 月 3 日生于孟加拉的圣蒂尼克坦，名字「Amartya」（不朽者）由泰戈尔所取；外祖父是梵文学者，他在泰戈尔创办的露天学校里长大。9 岁目睹 1943 年孟加拉大饥荒，约 300 万人死去。18 岁患口腔癌，经大剂量放疗存活。1953 年赴剑桥三一学院，1959 年获博士。此后辗转德里经济学院、伦敦政经、牛津、哈佛，1998 年获诺贝尔经济学奖，同年出任三一学院院长，是首位执掌该院的亚洲人。代表作：《集体选择与社会福利》(1970)、《贫困与饥荒》(1981)、《以自由看待发展》(1999)、《正义的理念》(2009)。</p>
+</section>
+<section class="card">
+<h2><span class="icon">◆</span>【关键节点】</h2>
+<ul class="tl">
+<li class="dim"><span class="yr">1943</span><span class="ev">孟加拉大饥荒，9 岁的他在校门口看饥民一路走过</span></li>
+<li class="dim"><span class="yr">1944</span><span class="ev">穆斯林零工卡德尔·米亚在骚乱中被刺，倒进森家院子</span></li>
+<li class="dim"><span class="yr">1952</span><span class="ev">确诊口腔鳞状细胞癌，在加尔各答接受放疗</span></li>
+<li><span class="yr">1957</span><span class="ev">获三一学院奖学研究员职位，四年自由，选了哲学</span></li>
+<li><span class="yr">1970</span><span class="ev">《集体选择与社会福利》；「帕累托自由的不可能性」</span></li>
+<li><span class="yr">1981</span><span class="ev">《贫困与饥荒》：饥荒是权利的失败，不是粮食的短缺</span></li>
+<li><span class="yr">1990</span><span class="ev">与哈克推出人类发展指数（HDI）；「一亿女性失踪」</span></li>
+<li><span class="yr">1998</span><span class="ev">诺贝尔经济学奖；用奖金创办 Pratichi 信托</span></li>
+<li class="dim"><span class="yr">2015</span><span class="ev">退出那烂陀大学校长连任，称政府不希望他留任</span></li>
+</ul>
+</section>
+<section class="card">
+<h2><span class="icon">◆</span>【关键决策】把自由的四年押给哲学、把饥荒改问成权利、接受一个「粗俗」的数字</h2>
+<p><strong>一、1957 年：四年无条件自由，他选了哲学。</strong>三一学院的奖学研究员职位让他四年里想做什么都行、不必交代。他在诺奖自传里称之为「激进的决定」。当时社会选择理论正被阿罗不可能性定理卡死。<strong>正是哲学训练让他后来能拆开阿罗的前提</strong>——允许人际之间比较福利，「不可能」就松动了。</p>
+<p><strong>二、1970 年代末：把饥荒从农业问题改成分配问题。</strong>受国际劳工组织委托研究饥荒时，主流框架是「粮食总量下降」。他回头查 1943 年孟加拉的数据，发现当年粮食供应<strong>比没有饥荒的 1941 年还高约 13%</strong>。死的是农村雇工、渔民、手艺人：战时加尔各答通胀，他们的工资和手艺换不到米。他由此提出 <strong>entitlement（权利/应得）分析</strong>——问的不是市场里有多少粮，而是每个人凭劳动、财产和交换能支配多少粮。</p>
+<p><strong>三、1989 年：同意做他自己觉得「粗俗」的指数。</strong>老同学、巴基斯坦经济学家哈克请他帮联合国开发计划署设计人类发展指数。森认为用一个数字概括人的生活太粗糙。哈克回答：我们需要一个和 GNP 同样粗俗的数字，只是不像 GNP 那样对人的生活视而不见。<strong>他接受了：要和单一数字竞争注意力，只能用另一个单一数字。</strong>此后 HDI 每年发布。</p>
+<span class="source">出处：Amartya Sen, Nobel Autobiography (1998)；《Poverty and Famines》(1981) 第 6 章；Sen, "A Decade of Human Development", Journal of Human Development (2000)。</span>
+</section>
+<section class="card">
+<h2><span class="icon">◆</span>【生涯转折】院子里的卡德尔·米亚，与 18 岁的放疗室</h2>
+<p><strong>1944 年，达卡。</strong>印巴分治前的教派骚乱中，一个满身是血的男人跌进森家院子——穆斯林零工卡德尔·米亚，在印度教徒聚居区被人刺伤。森的父亲送他去医院，他在路上说，妻子曾求他别去敌对社区，可家里已经没有吃的，他只能去找活。他死在了医院。<strong>11 岁的森从这件事里看见两样东西</strong>：贫困剥夺了人「不去冒险」的自由；而杀他的人只看见他的一个身份。前者后来成为《以自由看待发展》的核心，后者成为《身份与暴力》(2006) 的开篇。</p>
+<p><strong>1952 年，加尔各答。</strong>18 岁的他发现口中有个肿块，自己去查医学书，怀疑是癌，医生起初不信，活检证实为鳞状细胞癌。他在癌症医院接受大剂量放疗，读完能找到的文献，自己估算存活概率并不乐观。他活下来了，但留下了长期的口腔损伤。<strong>这段经历留下的是一种姿态：把自己的处境当成可以理性研究的问题，而不是被恐惧支配。</strong>次年他去了剑桥。</p>
+<span class="source">出处：Amartya Sen, 《Identity and Violence》(2006) 第 9 章；《Development as Freedom》(1999) 第 1 章；回忆录《Home in the World》(2021)。</span>
+</section>
+<section class="card">
+<h2><span class="icon">◆</span>【性格与习惯】骑车下村称体重、用小故事装定理、对自己的结论先下手</h2>
+<p><strong>骑自行车下村收数据。</strong>少年时他在圣蒂尼克坦周边村子给不识字的孩子办夜校；1983 年与森古普塔研究营养的性别偏差，他们到西孟加拉两个村子<strong>逐个给孩子称体重</strong>，发现女孩营养不良率显著高于男孩。理论家亲手做田野，在他那一代人里少见。</p>
+<p><strong>用文学情境装数学定理。</strong>1970 年的「自由主义悖论」用一本禁书《查泰莱夫人的情人》和「拘谨者」「放纵者」两人说明：尊重个人自由与帕累托原则可能冲突。《正义的理念》用三个孩子争一支笛子说明三种正义观各有道理。<strong>他把抽象冲突压缩成一个人人都能判断的小场景。</strong></p>
+<p><strong>先拆自己的结论。</strong>他最著名的命题是民主国家没发生过大饥荒；但 1989 年与德雷兹合写的《饥饿与公共行动》里，他主动写出反面：印度虽无饥荒，长期营养不良造成的超额死亡，<strong>每八年就超过中国大跃进饥荒的死亡人数</strong>。他不让自己的招牌命题替印度遮羞。</p>
+<span class="source">出处：Sen &amp; Sengupta, "Malnutrition of Rural Children and the Sex Bias", EPW (1983)；Sen, "The Impossibility of a Paretian Liberal", JPE (1970)；Drèze &amp; Sen《Hunger and Public Action》(1989) 第 11 章。</span>
+</section>
+<section class="card">
+<h2><span class="icon">◆</span>【争议与阴面】1943 年的数据之争、不肯给清单、民主命题的边界</h2>
+<p><strong>孟加拉的粮食真的没减少吗？</strong>他的成名论证依赖殖民政府的产量估计，而那套数据本身很粗。1980 年代鲍布里克在《Food Policy》上与他长期交锋；历史学家陶格 2009 年指出，1942 年秋的气旋和稻瘟（褐斑病）造成的减产被当年统计严重低估。<strong>「权利分析」作为框架大体站住了，「1943 年并不缺粮」这个具体结论却远没有他写的那么确定。</strong>他的回应多是重申框架，而非重核数据。</p>
+<p><strong>能力进路不肯给清单。</strong>他坚持「哪些能力重要」应由公共讨论决定，拒绝开列固定清单；合作者努斯鲍姆则列出十项核心能力。尊重了多元，代价是<strong>政策制定者拿不到可执行的目标</strong>，落地时只好退回 HDI 那种他自己也嫌粗的三维指数，权重还是拍定的。批评者说他赢了概念之争，把操作难题留给了别人。</p>
+<p><strong>「民主防饥荒」被说得太满，政治立场也让他卷入是非。</strong>民主能防住的是突发、可见、可报道的灾难，防不住慢性饥饿——这一点他自己承认。另一面，2013 年他公开说不希望莫迪当总理，随即被印度人民党议员要求收回他的「印度国宝」勋章；2015 年他退出那烂陀大学校长连任，而该校多年进展缓慢、开支受质疑。<strong>他是自由的辩护者，也成了印度政治极化里的一方符号。</strong></p>
+<span class="source">出处：Peter Bowbrick, Food Policy (1986) 与 Sen 的往复回应；Mark Tauger, "The Indian Famine Crises of World War II", British Scholar (2009)；Martha Nussbaum《Women and Human Development》(2000)。</span>
+</section>
+<section class="card">
+<h2><span class="icon">◆</span>【金句与出处】</h2>
+<ul class="quote-list">
+<li>
+<span class="en">"Starvation is the characteristic of some people not having enough food to eat. It is not the characteristic of there being not enough food to eat."</span>
+<span class="cn">饥饿描述的是一些人没有足够的食物可吃，而不是没有足够的食物存在。</span>
+<span class="src">— Poverty and Famines, 1981, 第 1 章开篇</span>
+</li>
+<li>
+<span class="en">"Development can be seen, it is argued here, as a process of expanding the real freedoms that people enjoy."</span>
+<span class="cn">本书主张，发展可以被看作扩展人们所享有的真实自由的过程。</span>
+<span class="src">— Development as Freedom, 1999, 导言</span>
+</li>
+<li>
+<span class="en">"No substantial famine has ever occurred in any independent and democratic country with a relatively free press."</span>
+<span class="cn">在任何拥有相对自由新闻的独立民主国家，从未发生过大规模饥荒。</span>
+<span class="src">— Development as Freedom, 1999, 第 7 章</span>
+</li>
+<li>
+<span class="en">"The purely economic man is indeed close to being a social moron."</span>
+<span class="cn">纯粹的「经济人」，几乎就是一个社会白痴。</span>
+<span class="src">— "Rational Fools", Philosophy &amp; Public Affairs, 1977</span>
+</li>
+</ul>
+</section>
+<section class="card think">
+<h2><span class="icon">◆</span>【对 BigCat 的启示】</h2>
+<p><strong>一，先换问题，再找答案。</strong>他每次突破都不是更好地回答旧问题，而是把「总量」换成「谁能支配」——评估 AI 对社会的影响，也该少问「总产出涨多少」，多问「哪些人的劳动还能换到收入」。<strong>二，指标会吃掉目标</strong>：GDP 之所以统治世界，是因为它只有一个数；想改变注意力，就要给出同样简洁的替代指标——团队的 benchmark 同理。<strong>三，衡量的是可选空间，不是结果</strong>：能力进路问「人能选择做成什么」，适用于评价一个工具、一个组织，也适用于评价自己的生活。<strong>四，给自己的招牌结论写反例</strong>，像他写「印度的骷髅」那样，比等别人来拆更体面。</p>
+</section>
+<section class="card crossx">
+<h2><span class="icon">◆</span>【越界 · 跨学科的联想】</h2>
+<ul>
+<li><b>分布式系统 · FLP 不可能性</b>：Fischer、Lynch、Paterson 1985 年证明，异步系统里只要可能有一个节点崩溃，确定性共识就无法保证；工程上的出路是加入超时、故障检测器或随机化，也就是补充信息。森走出阿罗不可能性定理的方法同构：允许人际比较，给社会选择补上被禁止的信息。不像在哪：系统里补的是时间信息，他补的是价值判断，后者无法被证明正确。</li>
+<li><b>心理学 · 享乐适应</b>：Brickman 等人 1978 年发现，彩票中奖者一年后并不比常人更快乐；森批评功利主义正是因为长期被剥夺的人会把欲望调低，主观满足因此不能当福利标尺。不像在哪：心理学把适应当作保护机制，他把它当作测量污染。</li>
+<li><b>复杂性科学 · 级联停电</b>：2003 年美加大停电影响约 5000 万人，发电能力并不短缺，是输电网的局部故障层层传导；1943 年的孟加拉同样是「总量够、通道断」。不像在哪：电网故障无人受益，饥荒里囤积者获利。</li>
+<li><b>控制论 · 负反馈</b>：Wiener 1948 年把稳定系统描述为靠误差信号自我纠偏；自由新闻与选举就是让饥荒信号传到决策者的反馈回路。不像在哪：这条回路对慢性、低噪声的营养不良几乎没有增益。</li>
+</ul>
+</section>
+<section class="card tk">
+<h2><span class="icon">◆</span>【十条要点】</h2>
+<ol class="takeaways">
+<li>森 9 岁目睹 1943 年孟加拉大饥荒，约 300 万人死去，这成为他一生研究饥荒与贫困的起点。</li>
+<li>1944 年穆斯林零工卡德尔·米亚因家中断粮冒险进入敌对社区找活而被刺死，揭示贫困剥夺了不去冒险的自由。</li>
+<li>18 岁患口腔癌接受大剂量放疗，把自己的病当作可以理性研究的问题，而不是被恐惧支配。</li>
+<li>三一学院四年无条件的研究职位被用来读哲学，这为后来拆开阿罗不可能性定理打下基础。</li>
+<li>「帕累托自由的不可能性」用《查泰莱夫人的情人》说明：尊重个人自由与帕累托原则可能互相冲突。</li>
+<li>权利分析把饥荒从粮食总量问题改成支配问题：1943 年的孟加拉供粮比 1941 年还高，死的是换不到米的人。</li>
+<li>人类发展指数是与 GNP 同样简单的单一数字，用来争夺注意力，迫使各国在收入之外报告寿命与教育。</li>
+<li>1943 年并不缺粮的具体结论受到产量数据质疑，权利分析的框架大体站住，实证结论却没那么确定。</li>
+<li>能力进路拒绝开列固定的能力清单，尊重了多元，却让政策落地时缺少可执行的目标。</li>
+<li>民主与自由新闻能防住突发饥荒，防不住长期营养不良，印度的超额死亡就是这一命题的边界。</li>
+</ol>
+</section>
+<section class="card">
+<h2><span class="icon">◆</span>【深入思考】</h2>
+<details>
+<summary>他生在今天会怎样？</summary>
+<div>他会把权利分析用到 AI 上：自动化未必让总产出下降，却可能让一大批人的劳动「换不到米」——这正是 1943 年的结构。他也会追问：当信息由推荐算法分配，灾难信号能否到达决策者，取决于它是否「有流量」。<strong>他关心的不会是 AI 多强，而是谁的支配能力因它塌缩。</strong></div>
+</details>
+<details>
+<summary>他成功的条件不可复制吗？</summary>
+<div>不可复制的是那个组合：泰戈尔学校的跨文化教养、梵文与西方哲学的双重训练、剑桥给出的四年无条件时间，以及亲眼见过饥荒的童年。可迁移的是一个方法——<strong>在一门技术学科卡住时，去相邻的哲学层面检查它的前提</strong>。很多「不可能」，只是信息集被设得太窄。</div>
+</details>
+<details>
+<summary>他的盲点反映什么？</summary>
+<div>他擅长重新定义问题，却不太愿意在自己最著名的结论上重新核账，也拒绝为能力进路给出可执行清单。<strong>概念创新者的典型盲点是：把框架的胜利当作具体结论的胜利。</strong>反问：你最自豪的那个框架里，哪一个具体数字从未被你亲手复核过？</div>
+</details>
+</section>
+<nav><a href="index.html">← 返回 Biographies</a></nav>
+<footer>BigCat · Biographies · Day 74 · 2026</footer>
+</div>
+<script src="https://hub.cissychen.com/comments.js" defer></script>
+<script src="https://hub.cissychen.com/search.js" defer></script>
+<script src="https://hub.cissychen.com/index-button.js" defer></script>
+<script src="https://hub.cissychen.com/i18n-tts.js" defer></script>
+</body>
+</html>
